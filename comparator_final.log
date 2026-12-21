@@ -1,0 +1,367 @@
+Resolving dependencies
+Building Challenge
+⚠ [18250/18252] Built Challenge (2.5s)
+warning: Challenge.lean:70:8: declaration uses `sorry`
+Build completed successfully (18252 jobs).
+Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, F12044i7.op_R1, propext, Quot.sound, Classical.choice, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam] from Challenge
+Building Solution
+✔ [18250/18304] Built F12044i7.Defs (2.4s)
+⚠ [18252/18304] Built F12044i7.N_P1 (3.5s)
+warning: F12044i7/N_P1.lean:30:138: This simp argument is unused:
+  Ne.symm hne
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Finset.filter_insert, Finset.filter_singleton, h₁, h₂, hne]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: F12044i7/N_P1.lean:38:20: This simp argument is unused:
+  Finset.sum_filter
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [degreeIn]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+✔ [18254/18304] Built F12044i7.N_G1 (3.0s)
+✔ [18256/18304] Built F12044i7.N_P2 (4.3s)
+⚠ [18258/18304] Built F12044i7.N_P3 (2.9s)
+warning: F12044i7/N_P3.lean:26:23: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+⚠ [18260/18304] Built F12044i7.N_G2 (2.0s)
+warning: F12044i7/N_G2.lean:67:34: This simp argument is unused:
+  StripEdge.noConfusion
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [incident, strip, stripEnds, star, Finset.mem_insert, Finset.mem_singleton, StripEdge.horizontal.injEq,
+    or_false, aux_G2_vertex_eq]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: F12044i7/N_G2.lean:73:6: This simp argument is unused:
+  StripEdge.noConfusion
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [incident, strip, stripEnds, star, Finset.mem_insert, Finset.mem_singleton, false_or,
+    StripEdge.vertical.injEq]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+✔ [18262/18304] Built F12044i7.N_C1 (4.0s)
+⚠ [18264/18304] Built F12044i7.N_G3 (4.8s)
+warning: F12044i7/N_G3.lean:53:29: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: F12044i7/N_G3.lean:64:29: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: F12044i7/N_G3.lean:53:29: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: F12044i7/N_G3.lean:64:29: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+✔ [18266/18304] Built F12044i7.N_C2 (4.7s)
+✔ [18268/18304] Built F12044i7.N_G5 (5.4s)
+⚠ [18270/18304] Built F12044i7.N_G4 (5.6s)
+warning: F12044i7/N_G4.lean:46:13: This simp argument is unused:
+  edgeBox
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [strip, stripEnds, vertex, point, Matrix.cons_val_zero, Matrix.cons_val_one,
+    Matrix.head_cons] at hx hy
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: F12044i7/N_G4.lean:47:25: This simp argument is unused:
+  Matrix.head_cons
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [edgeBox, strip, stripEnds, vertex, point, Matrix.cons_val_zero, Matrix.cons_val_one] at hx hy
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: F12044i7/N_G4.lean:72:10: This simp argument is unused:
+  edgeBox
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [strip, stripEnds, point, vertex] at hx
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [18272/18304] Built F12044i7.N_B1 (6.1s)
+warning: F12044i7/N_B1.lean:67:38: This simp argument is unused:
+  bottom
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [railLine, middle, top] at hr
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: F12044i7/N_B1.lean:67:46: This simp argument is unused:
+  middle
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [railLine, bottom, top] at hr
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: F12044i7/N_B1.lean:67:54: This simp argument is unused:
+  top
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [railLine, bottom, middle] at hr
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: F12044i7/N_B1.lean:70:38: This simp argument is unused:
+  bottom
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [railLine, middle, top] at hr
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: F12044i7/N_B1.lean:70:46: This simp argument is unused:
+  middle
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [railLine, bottom, top] at hr
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: F12044i7/N_B1.lean:70:54: This simp argument is unused:
+  top
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [railLine, bottom, middle] at hr
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: F12044i7/N_B1.lean:72:69: This simp argument is unused:
+  middle
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [gapRegion, railLine, bottom, top] at hp hr
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: F12044i7/N_B1.lean:77:12: This simp argument is unused:
+  edgeBox
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [strip, stripEnds, point, middle, outerRow, top, bottom, Set.mem_uIcc] at hh
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: F12044i7/N_B1.lean:82:12: This simp argument is unused:
+  edgeBox
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [strip, stripEnds, point, middle, outerRow, top, bottom, Set.mem_uIcc] at hh
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: F12044i7/N_B1.lean:94:75: This simp argument is unused:
+  top
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [outerRow, bottom, *]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: F12044i7/N_B1.lean:99:67: This simp argument is unused:
+  bottom
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [outerRow, top, *]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: F12044i7/N_B1.lean:161:16: This simp argument is unused:
+  edgeBox
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [strip, stripEnds, point, he]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: F12044i7/N_B1.lean:165:64: This simp argument is unused:
+  Fin.val_ofNat
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [top, bottom, middle] at ⊢
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: F12044i7/N_B1.lean:176:67: This simp argument is unused:
+  gapRegion
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [top, bottom] at hg hg' ⊢
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: F12044i7/N_B1.lean:178:51: This simp argument is unused:
+  gapRegion
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [top, bottom] at hg hg' ⊢
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: F12044i7/N_B1.lean:176:124: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: F12044i7/N_B1.lean:176:136: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: F12044i7/N_B1.lean:176:120: Unused tactic linter: `<;>` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: F12044i7/N_B1.lean:176:124: Unused tactic linter: `congr 1` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: F12044i7/N_B1.lean:176:132: Unused tactic linter: `<;>` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: F12044i7/N_B1.lean:176:136: Unused tactic linter: `exact aux_B1_box_unique _ _ _ _ ⟨hg.1, hg.2.1⟩ ⟨hg'.1, hg'.2.1⟩` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: F12044i7/N_B1.lean:178:14: Unused tactic linter: `try` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [18274/18304] Built F12044i7.N_P4 (12s)
+warning: F12044i7/N_P4.lean:32:72: This simp argument is unused:
+  Finset.mem_coe
+
+Hint: Omit it from the simp argument list.
+  [apply] simp_all [Finset.filter_insert, Finset.filter_singleton, Set.InjOn, Finset.mem_insert, Finset.mem_singleton,
+    even_iff_two_dvd]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: F12044i7/N_P4.lean:33:69: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: F12044i7/N_P4.lean:33:65: Unused tactic linter: `<;>` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: F12044i7/N_P4.lean:33:69: Unused tactic linter: `aesop` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [18276/18304] Built F12044i7.N_K2 (12s)
+warning: F12044i7/N_K2.lean:95:53: This simp argument is unused:
+  Function.comp_def
+
+Hint: Omit it from the simp argument list.
+  [apply] simp_all [middle, top, bottom, Equiv.swap_apply_def]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: F12044i7/N_K2.lean:108:53: This simp argument is unused:
+  Function.comp_def
+
+Hint: Omit it from the simp argument list.
+  [apply] simp_all [middle, top, bottom, Equiv.swap_apply_def]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+✔ [18278/18304] Built F12044i7.N_B2 (3.4s)
+⚠ [18280/18304] Built F12044i7.N_K1 (3.4s)
+warning: F12044i7/N_K1.lean:24:8: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  S̵e̵t̵.̵m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵S̲e̲t̲.̲m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+⚠ [18282/18304] Built F12044i7.N_K3 (3.3s)
+warning: F12044i7/N_K3.lean:15:32: This simp argument is unused:
+  Int.mul_emod
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [outerRow, Int.add_emod]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [18284/18304] Built F12044i7.N_B3 (3.7s)
+warning: F12044i7/N_B3.lean:43:57: This simp argument is unused:
+  Set.mem_Icc
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Set.mem_pi, Set.mem_univ, true_implies]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: F12044i7/N_B3.lean:61:97: This simp argument is unused:
+  bottom
+
+Hint: Omit it from the simp argument list.
+  [apply] simp_all [railLine, strip, stripEnds, vertex, point, middle, top]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: F12044i7/N_B3.lean:61:105: This simp argument is unused:
+  top
+
+Hint: Omit it from the simp argument list.
+  [apply] simp_all [railLine, strip, stripEnds, vertex, point, middle, bottom]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: F12044i7/N_B3.lean:63:73: This simp argument is unused:
+  bottom
+
+Hint: Omit it from the simp argument list.
+  [apply] simp_all [railLine, strip, stripEnds, point, middle, top]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: F12044i7/N_B3.lean:63:81: This simp argument is unused:
+  top
+
+Hint: Omit it from the simp argument list.
+  [apply] simp_all [railLine, strip, stripEnds, point, middle, bottom]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [18286/18304] Built F12044i7.N_K4 (4.1s)
+warning: F12044i7/N_K4.lean:40:68: This simp argument is unused:
+  Finset.insert_comm
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [outerRow, untouchedRow, h, middle, top, bottom, Function.comp_def, Equiv.swap_apply_def, hp.1, hp.2.1,
+    hp.2.2.1, hp.2.2.2, hm.1] at *
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [18288/18304] Built F12044i7.N_B4 (3.5s)
+warning: F12044i7/N_B4.lean:23:43: This simp argument is unused:
+  Prod.fst
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [incident, strip, stripEnds, Prod.snd] at hi
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: F12044i7/N_B4.lean:23:53: This simp argument is unused:
+  Prod.snd
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [incident, strip, stripEnds, Prod.fst] at hi
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: F12044i7/N_B4.lean:25:38: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: F12044i7/N_B4.lean:25:38: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: F12044i7/N_B4.lean:95:33: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  S̵e̵t̵.̵m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵S̲e̲t̲.̲m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+✔ [18290/18304] Built F12044i7.N_H1 (3.3s)
+✔ [18292/18304] Built F12044i7.N_A1 (3.0s)
+✔ [18294/18304] Built F12044i7.N_H2 (2.9s)
+✔ [18296/18304] Built F12044i7.N_H3 (2.5s)
+✔ [18298/18304] Built F12044i7.Final (2.5s)
+✔ [18300/18304] Built F12044i7 (2.7s)
+⚠ [18302/18304] Built Solution (2.3s)
+warning: Solution.lean:10:22: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: Solution.lean:10:18: Unused tactic linter: `<;>` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: Solution.lean:10:22: Unused tactic linter: `assumption` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Build completed successfully (18304 jobs).
+Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, F12044i7.op_R1, propext, Quot.sound, Classical.choice, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam] from Solution
+Running Lean paranoid kernel on solution
+Lean paranoid kernel accepts the solution
+Running lean4lean kernel on solution
+checked 30317 declarations
+lean4lean kernel accepts the solution
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+Running con-leche kernel on solution
+con-leche: accepted 30316 declarations (--verified)
+con-leche kernel accepts the solution
+Running con-ron kernel on solution
+con-ron: accepted 30316 declarations (--verified)
+con-ron kernel accepts the solution
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Your solution is okay!
+WARNING: Sandbox disabled, this run is not trustworthy.
+con-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)

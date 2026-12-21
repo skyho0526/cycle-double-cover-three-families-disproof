@@ -1,0 +1,121 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+# formalization.yaml v0.4
+version: "v0.4"
+
+project:
+  name: "Disproof of the three-family cycle double cover claim for infinite plane graphs"
+  description: >-
+    This formalization disproves the claim that every infinite connected plane graph with at
+    least three vertices, no loops, no cut vertex, no edge accumulation point, and finitely many
+    outer boundary components admits the requested three-family cycle double cover. Such a
+    cover uses each edge in exactly two occurrences of nonempty finite even subgraphs and
+    assigns each occurrence to one of three families. Each family is pairwise edge-disjoint
+    and meets each vertex in only finitely many occurrences. The counterexample is a cubic
+    graph drawn on three horizontal rows with a repeating sequence of two vertical edges to
+    the top row followed by two to the bottom row. Its outer boundary has exactly two
+    components.
+  authors:
+    - "Ho Kim"
+  license: "Apache-2.0"
+  responsible_maintainers:
+    - "Ho Kim"
+
+classification:
+  arxiv: ['math.CO']
+  msc2020: ['05C10', '05C38', '05C63']
+
+sources:
+  - title: "Disproof of the three-family cycle double cover claim for infinite plane graphs"
+    authors:
+      - "Ho Kim"
+    contributors:
+      - name: "gpt-6.2-sol (OpenAI language model agent)"
+        role: "Model family used for the natural-language proof, referee reviews and Lean design. This model passed one Lean node."
+      - name: "gpt-6.1-terra (OpenAI language model agent)"
+        role: "Passed 22 Lean nodes."
+    id: "F12044i7.aux_op_R1"
+    type: "original-proof"
+    location: "The counterexample and proof assembled in Final.lean"
+    relationship: other
+    license: "Apache-2.0"
+    author_endorsement: "n/a"
+    note: >-
+      LLM agents produced the natural-language proof and Lean refutation. A limited search
+      of the web, arXiv, and GitHub during screening found no earlier proof.
+  - title: "Cycle double covers of infinite planar graphs (revised)"
+    authors:
+      - "Mohammad Javaheri"
+    id: "https://arxiv.org/abs/2612.12044"
+    type: "paper"
+    location: "Concluding remarks and open problems, in the Number of cycles paragraph"
+    relationship: other
+    note: >-
+      The paper, posted 2026-12-07, asks whether its cycle double cover existence result can be
+      strengthened to a cover that can be assigned to three locally finite families of pairwise
+      edge-disjoint finite cycles. The paper supplies the question. The Lean theorem answers it
+      in the negative by exhibiting a counterexample.
+
+related_formalizations: []
+
+status:
+  scope: >-
+    The theorem proves the negation of the full universal three-family claim by exhibiting
+    an eligible graph with no cover of the specified kind.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: []
+
+automation:
+  methods:
+    - method: "agent"
+      models: ["gpt-6.2-sol", "gpt-6.1-terra"]
+      framework: "LLM prover, referee, design and Lean formalization pipeline orchestrated from Claude Code"
+      tool_setup: >-
+        The gpt-6.2-sol model family produced the natural-language proof, referee reviews and
+        Lean design. Of the 23 Lean nodes, 22 passed with gpt-6.1-terra and 1 passed with
+        gpt-6.2-sol. The Lean modules in the `F12044i7` directory total 2,296 lines, and the assembly check returned
+        OK for 44 declarations.
+  notes: >-
+    LLM agents generated the natural-language proof and the Lean development. Neither has
+    been reviewed by a human.
+
+fidelity:
+  divergences: >-
+    The source poses the universal existence question in affirmative form. The Lean theorem
+    proves its negation as the existence of an eligible counterexample. Lean represents the
+    plane by pairs of real coordinates and edges by indices with simple arcs, which permits
+    parallel edges. Infinitely many vertices imply at least three vertices. Conversely, the
+    absence of edge accumulation gives finite incidence at each vertex, so an infinite graph
+    under the source hypotheses has infinitely many vertices. Only edges lying on the frontier
+    of an unbounded complementary component and their endpoints contribute to the boundary
+    component count, which may be zero. Occurrence indices permit repeated cycles, and a
+    cycle is a nonempty finite even edge set that may be disconnected. The family conditions
+    include edge-disjointness and finiteness of the occurrences meeting each vertex. Empty
+    families are allowed. The fidelity report returned FAITHFUL with high confidence.
+
+review:
+  status: >-
+    Agent-reviewed natural-language proof. No human review of the proof or the Lean development.
+  reviewers:
+    - "LLM referee agent 1 (gpt-6.2-sol model family), natural-language proof only"
+    - "LLM referee agent 2 (gpt-6.2-sol model family), natural-language proof only"
+  notes: >-
+    Both referees returned ACCEPT, and the claim audit returned PASS. The probe gate passed
+    with verdict CONSISTENT, zero pieces of defect evidence, and zero untested categories.
+    The fact sheet also records probe DEFECT and fidelity UNFAITHFUL judgments from checks
+    that read the affirmative question as the claim to prove and flagged the reverse direction.
+    This reversal is intentional. The written proof is marked DISPROVED and the Lean theorem
+    is the negation of the universal claim. The solution has no sorry and uses only propext,
+    Classical.choice, and Quot.sound. The recorded Comparator run returned OK using
+    lake comparator --paranoid --inadvisably-no-sandbox with Lean 4.36.0 and the sandbox disabled.
+
+alignment:
+  namespace: "F12044i7"
+  statements:
+    - source: "Cycle double covers of infinite planar graphs (revised), arXiv:2612.12044, Number of cycles"
+      lean: "F12044i7.op_R1"
+      module: "Solution"
+      status: "adapted"
+      note: "The theorem refutes the source claim by exhibiting an eligible graph with no three-family cycle double cover."
+
+acknowledgements: "Mathlib and Mohammad Javaheri for the source question."
